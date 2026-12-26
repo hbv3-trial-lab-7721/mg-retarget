@@ -1,0 +1,11 @@
+merge_queue:
+  max_parallel_checks: 3
+queue_rules:
+  - name: default
+    batch_size: 2
+    batch_max_wait_time: 5 s
+    merge_method: merge
+    queue_conditions:
+      - check-success = test
+    merge_conditions:
+      - check-success = test
